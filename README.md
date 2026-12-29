@@ -13,7 +13,7 @@
 > [!IMPORTANT]
 > **开源声明**：**WCLab+** 是基于 [huami1314/WCLab](https://github.com/huami1314/WCLab)（原作者：[huami1314](https://github.com/huami1314) / `huamidev`）的开源二次修改版本，严格遵循 **GNU GPL v3** 协议。核心沙盒逃逸通道（`hotd0g` / `worse_query`）、微信实验缓存读写引擎、多开/备份/热更新/彩蛋/铃声/启动图与整体 UI 框架均源自原版 [WCLab](https://github.com/huami1314/WCLab)。欢迎前往原项目点 Star 支持原作者！
 
-## 相对原版 WCLab 的二改新增功能
+## 相对原版 WCLab 的新增功能
 
 | 模块 | 新增/增强内容 |
 | --- | --- |
