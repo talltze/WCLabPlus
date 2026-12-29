@@ -1,0 +1,3181 @@
+{
+  "timestamp": 1798559593,
+  "categories": [
+    {
+      "id": "visual",
+      "title": "界面与视觉",
+      "symbol": "sparkles",
+      "i18n": {
+        "en": {
+          "title": "Interface"
+        },
+        "zh-Hant": {
+          "title": "介面與視覺"
+        }
+      }
+    },
+    {
+      "id": "chat",
+      "title": "聊天与消息",
+      "symbol": "bubble.left.and.bubble.right",
+      "i18n": {
+        "en": {
+          "title": "Chats & Messages"
+        },
+        "zh-Hant": {
+          "title": "聊天與訊息"
+        }
+      }
+    },
+    {
+      "id": "voice",
+      "title": "语音、翻译与提醒",
+      "symbol": "mic",
+      "i18n": {
+        "en": {
+          "title": "Voice, Translate & Reminders"
+        },
+        "zh-Hant": {
+          "title": "語音、翻譯與提醒"
+        }
+      }
+    },
+    {
+      "id": "camera",
+      "title": "拍摄与通话",
+      "symbol": "camera",
+      "i18n": {
+        "en": {
+          "title": "Camera & Calls"
+        },
+        "zh-Hant": {
+          "title": "拍攝與通話"
+        }
+      }
+    },
+    {
+      "id": "moments",
+      "title": "朋友圈与状态",
+      "symbol": "camera.aperture",
+      "i18n": {
+        "en": {
+          "title": "Moments & Status"
+        },
+        "zh-Hant": {
+          "title": "朋友圈與狀態"
+        }
+      }
+    },
+    {
+      "id": "favorites",
+      "title": "收藏、笔记与阅读",
+      "symbol": "star",
+      "i18n": {
+        "en": {
+          "title": "Favorites, Notes & Reader"
+        },
+        "zh-Hant": {
+          "title": "收藏、筆記與閱讀"
+        }
+      }
+    },
+    {
+      "id": "utility",
+      "title": "群聊、搜索与工具",
+      "symbol": "wrench.and.screwdriver",
+      "i18n": {
+        "en": {
+          "title": "Groups, Search & Tools"
+        },
+        "zh-Hant": {
+          "title": "群組、搜尋與工具"
+        }
+      }
+    },
+    {
+      "id": "finder",
+      "title": "视频号与播放",
+      "symbol": "play.rectangle",
+      "i18n": {
+        "en": {
+          "title": "Channels & Playback"
+        },
+        "zh-Hant": {
+          "title": "影片號與播放"
+        }
+      }
+    },
+    {
+      "id": "privacy",
+      "title": "净化与隐私",
+      "symbol": "shield",
+      "i18n": {
+        "en": {
+          "title": "Cleanup & Privacy"
+        },
+        "zh-Hant": {
+          "title": "淨化與隱私"
+        }
+      }
+    },
+    {
+      "id": "experimental",
+      "title": "实验性",
+      "symbol": "testtube.2",
+      "i18n": {
+        "en": {
+          "title": "Experimental"
+        },
+        "zh-Hant": {
+          "title": "實驗性"
+        }
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "clicfg_ios26_redesign_enabled",
+      "title": "液态玻璃界面",
+      "desc": "启用微信 8.0.81 液态玻璃界面设计（需 iOS 26 及系统/界面支持，建议配合开启「全屏视频新交互」）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_ios26_redesign_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Liquid Glass Interface",
+          "desc": "Enables WeChat 8.0.81 Liquid Glass UI design (requires iOS 26 support; pair with New Full-Screen Video Controls)."
+        },
+        "zh-Hant": {
+          "title": "液態玻璃介面",
+          "desc": "啟用微信 8.0.81 液態玻璃介面設計（需 iOS 26 及系統/介面支援，建議配合開啟「全螢幕影片新互動」）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_video_msg_new_interaction",
+      "title": "全屏视频新交互",
+      "desc": "全屏查看视频换用新版底部控制条与进度条，支持保存视频帧；开启液态玻璃界面时建议同步启用（8.0.81+）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_video_msg_new_interaction",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Full-Screen Video Controls",
+          "desc": "Uses the new bottom control bar and scrubber in full-screen video playback with frame saving (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "全螢幕影片新互動",
+          "desc": "全螢幕檢視影片換用新版底部控制列與進度條，支援儲存影片畫面；開啟液態玻璃介面時建議同步啟用（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_main_frame_menu_search_entry",
+      "title": "首页右上角搜索",
+      "desc": "首页顶部搜索框滑出后，在右上角加号旁显示快捷搜索按钮（原版 WCLab 保留项）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_main_frame_menu_search_entry",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Search Button on Chats",
+          "desc": "Shows a search button next to + at the top right when the Chats search bar scrolls away."
+        },
+        "zh-Hant": {
+          "title": "首頁右上角搜尋",
+          "desc": "首頁頂部搜尋框滑出後，在右上角加號旁顯示快捷搜尋按鈕（原版 WCLab 保留項）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_main_session_aggregation_enable",
+      "title": "双击未读与未读筛选",
+      "desc": "双击底部「微信」标签或长按打开未读消息聚合视图，并支持首页筛选聚合未读聊天（8.0.81+，需重启生效）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_main_session_aggregation_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_main_session_aggregation_longpress",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_unread_aggregation_filter_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Unread Aggregation & Filter",
+          "desc": "Double-tap or long-press the Chats tab to aggregate and filter unread chats (8.0.81+, restart required)."
+        },
+        "zh-Hant": {
+          "title": "雙擊未讀與未讀篩選",
+          "desc": "雙擊底部「微信」標籤或長按開啟未讀訊息聚合檢視，並支援首頁篩選聚合未讀聊天（8.0.81+，需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_apns_content_new_setting_ui",
+      "title": "通知显示头像",
+      "desc": "在微信消息通知设置中显示头像开关选项。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_apns_content_new_setting_ui",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Profile Photos in Notifications",
+          "desc": "Adds the profile photo option in notification settings."
+        },
+        "zh-Hant": {
+          "title": "通知顯示大頭貼",
+          "desc": "在微信訊息通知設定中顯示大頭貼開關選項。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_notification_enable_multi_level_ios",
+      "title": "iOS 分级通知",
+      "desc": "开启 iOS 多级消息通知设置与分类提醒能力（8.0.81+）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_notification_enable_multi_level_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "iOS Multi-Level Notifications",
+          "desc": "Enables tiered notification settings on iOS (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "iOS 分級通知",
+          "desc": "開啟 iOS 多級訊息通知設定與分類提醒能力（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "dark_bubble_style",
+      "title": "深色气泡新配色",
+      "desc": "深色模式下聊天气泡换用新版配色（需重启生效）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_dark_bubble_style",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Dark Mode Bubble Style",
+          "desc": "Uses the new dark mode chat bubble palette (restart required)."
+        },
+        "zh-Hant": {
+          "title": "深色氣泡新配色",
+          "desc": "深色模式下聊天氣泡換用新版配色（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "new_contacts_search",
+      "title": "通讯录独立搜索",
+      "desc": "启用新版通讯录页面：顶部入口合并，点搜索框进入只搜联系人的独立搜索页，不再跳转全局搜索。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_use_new_contacts_vc",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_use_contacts_search_page",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Contacts & Dedicated Search",
+          "desc": "Switches to the new Contacts UI with a dedicated contact-only search page."
+        },
+        "zh-Hant": {
+          "title": "通訊錄獨立搜尋",
+          "desc": "啟用新版通訊錄頁面：頂部入口合併，點搜尋框進入只搜聯絡人的獨立搜尋頁，不再跳轉全域搜尋。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_new_friend_time_display_open_switch",
+      "title": "新的朋友显示时间",
+      "desc": "「新的朋友」列表中每条好友申请下方显示具体时间。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_new_friend_time_display_open_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Timestamps in New Friends",
+          "desc": "Shows request timestamps in the New Friends list."
+        },
+        "zh-Hant": {
+          "title": "新的朋友顯示時間",
+          "desc": "「新的朋友」列表中每條好友申請下方顯示具體時間。"
+        }
+      }
+    },
+    {
+      "id": "quick_reply_banner_settings",
+      "title": "新版横幅快捷回复设置",
+      "desc": "启用应用内横幅快捷回复新版设置与横幅内容显示选项。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_quick_reply_new_switch",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_quick_reply_show_content_setting",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Quick-Reply Banner Settings",
+          "desc": "Enables the new in-app quick-reply banner and preview content settings."
+        },
+        "zh-Hant": {
+          "title": "新版橫幅快捷回覆設定",
+          "desc": "啟用應用程式內橫幅快捷回覆新版設定與橫幅內容顯示選項。"
+        }
+      }
+    },
+    {
+      "id": "ipad_multiwindow_and_notification",
+      "title": "iPadOS 26 多窗口与后台通知",
+      "desc": "启用 iPadOS 26 多窗口支持，并在 iPad 主窗口未激活时仍显示消息通知（仅 iPad，8.0.81+）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_ipad_multiwindow_ios26_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ipad_main_window_inactive_notification_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "iPadOS 26 Multi-Window & Notifications",
+          "desc": "Enables iPadOS 26 multi-window support and inactive-window notifications (iPad only, 8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "iPadOS 26 多視窗與背景通知",
+          "desc": "啟用 iPadOS 26 多視窗支援，並在 iPad 主視窗未啟用時仍顯示訊息通知（僅 iPad，8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_ios_wxa_game_quick_reply_landscape",
+      "title": "横屏小游戏内快捷回复",
+      "desc": "游玩横屏小游戏时支持直接弹出消息浮层快捷回复（8.0.81+）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_ios_wxa_game_quick_reply_landscape",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Quick Reply in Landscape Mini-Games",
+          "desc": "Reply to messages directly while playing landscape Mini-Games (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "橫螢幕小遊戲內快捷回覆",
+          "desc": "遊玩橫螢幕小遊戲時支援直接彈出訊息浮層快捷回覆（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_homepage_top_righe_add_note_entry",
+      "title": "首页「+」菜单写笔记入口",
+      "desc": "在首页右上角「+」菜单中加入「写笔记」入口（若同时在动态配置加号菜单中手动添加，可能会出现两项）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_homepage_top_righe_add_note_entry",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Write Note in Home + Menu",
+          "desc": "Adds a Write Note entry to the Chats + menu (avoid duplicating if added via + Menu)."
+        },
+        "zh-Hant": {
+          "title": "首頁「+」選單寫筆記入口",
+          "desc": "在首頁右上角「+」選單中加入「寫筆記」入口（若同時在動態配置加號選單中手動新增，可能會出現兩項）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_chat_album_pagesheet_mode",
+      "title": "聊天窗半屏相册",
+      "desc": "聊天窗口点击相册时，以半屏卡片面板方式展开相册选择器。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_chat_album_pagesheet_mode",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Half-Sheet Photo Picker",
+          "desc": "Opens the photo picker in chats as a half-height sheet."
+        },
+        "zh-Hant": {
+          "title": "聊天視窗半螢幕相簿",
+          "desc": "聊天視窗點擊相簿時，以半螢幕卡片面板方式展開相簿選擇器。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_album_send_instant_dismiss",
+      "title": "相册发送后立即关闭",
+      "desc": "从相册选择图片/视频点击发送后立即收起选图面板，减少等待卡顿（8.0.81+）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_album_send_instant_dismiss",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Instant Dismiss After Album Send",
+          "desc": "Dismisses the photo picker immediately upon tapping Send (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "相簿傳送後立即關閉",
+          "desc": "從相簿選擇圖片/影片點擊傳送後立即收起選圖面板，減少等待卡頓（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_album_swipe_confirm_enable",
+      "title": "滑动关闭相册防误触确认",
+      "desc": "已选照片时下拉滑动关闭相册选择页会弹出确认，避免误滑丢失已选项。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_album_swipe_confirm_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Confirm Before Swipe-Dismissing Album",
+          "desc": "Asks for confirmation when swiping down to close the album picker."
+        },
+        "zh-Hant": {
+          "title": "滑動關閉相簿防誤觸確認",
+          "desc": "已選照片時下拉滑動關閉相簿選擇頁會彈出確認，避免誤滑遺失已選項。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_multimsg_copy_open_type",
+      "title": "新版多选消息复制",
+      "desc": "多选聊天消息工具栏在转发与收藏之间新增「复制」按钮，复制后可直接用微信粘贴发送。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_multimsg_copy_open_type",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Multi-Select Message Copy",
+          "desc": "Adds a Copy button to the multi-select message toolbar."
+        },
+        "zh-Hant": {
+          "title": "新版多選訊息複製",
+          "desc": "多選聊天訊息工具列在轉發與收藏之間新增「複製」按鈕，複製後可直接用微信貼上傳送。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_multi_select_msg_batch_select_open_switch",
+      "title": "消息多选批量勾选",
+      "desc": "消息多选模式下支持按区间快速批量勾选多条消息。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_multi_select_msg_batch_select_open_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Batch Range Select Messages",
+          "desc": "Allows batch-selecting a range of messages in multi-select mode."
+        },
+        "zh-Hant": {
+          "title": "訊息多選批次勾選",
+          "desc": "訊息多選模式下支援按區間快速批次勾選多則訊息。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_msg_media_group_enabled",
+      "title": "图片堆叠合并",
+      "desc": "连续发送的多张图片自动折叠为堆叠卡片展示（原版 WCLab 保留项，值为 2）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_msg_media_group_enabled",
+          "value": "2"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Stacked Photo Groups",
+          "desc": "Groups consecutive photos in chat into a single stacked card (value 2)."
+        },
+        "zh-Hant": {
+          "title": "圖片堆疊合併",
+          "desc": "連續傳送的多張圖片自動摺疊為堆疊卡片顯示（原版 WCLab 保留項，值為 2）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_msg_media_group_fold_tips_enabled",
+      "title": "成组图视频折叠提示",
+      "desc": "聊天中连续发送成组图片与视频时显示折叠提示（8.0.81+）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_msg_media_group_fold_tips_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Media Group Fold Tips",
+          "desc": "Shows fold tips for grouped photos and videos in chat (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "成組圖影片摺疊提示",
+          "desc": "聊天中連續傳送成組圖片與影片時顯示摺疊提示（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "msg_batch_revoke_and_fold",
+      "title": "批量撤回与折叠撤回提示",
+      "desc": "支持批量撤回连续发送的消息，并将聊天中的多条撤回提示自动折叠。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_msg_batch_revoke_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_msg_revoke_fold_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Batch Recall & Fold Recall Notices",
+          "desc": "Supports batch-recalling messages and folds repeated recall notices."
+        },
+        "zh-Hant": {
+          "title": "批次收回與摺疊收回提示",
+          "desc": "支援批次收回連續傳送的訊息，並將聊天中的多則收回提示自動摺疊。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_msg_revokewhensending_close",
+      "title": "允许撤回发送中的消息",
+      "desc": "消息尚在上传/发送过程中即可点击撤回（反向开关：写入 0 开启）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_msg_revokewhensending_close",
+          "value": "0"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Recall While Sending",
+          "desc": "Allows recalling messages that are still uploading/sending (reverse flag: 0 enables)."
+        },
+        "zh-Hant": {
+          "title": "允許收回傳送中的訊息",
+          "desc": "訊息尚在上傳/傳送過程中即可點擊收回（反向開關：寫入 0 開啟）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_videomsg_rawvideo_close",
+      "title": "聊天可发送原画视频",
+      "desc": "发送视频消息时允许勾选原视频发送，减少二次压缩（反向开关：写入 0 开启）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_videomsg_rawvideo_close",
+          "value": "0"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Send Original Video in Chats",
+          "desc": "Allows sending original uncompressed videos in chats (reverse flag: 0 enables)."
+        },
+        "zh-Hant": {
+          "title": "聊天可傳送原畫影片",
+          "desc": "傳送影片訊息時允許勾選原影片傳送，減少二次壓縮（反向開關：寫入 0 開啟）。"
+        }
+      }
+    },
+    {
+      "id": "msg_resend_menu_and_batch",
+      "title": "消息重发与批量重发",
+      "desc": "启用消息重发菜单及批量重发能力（8.0.80+）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_support_resend_menu",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_support_batch_resend",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Message Resend & Batch Resend",
+          "desc": "Enables the resend menu and batch resend for messages (8.0.80+)."
+        },
+        "zh-Hant": {
+          "title": "訊息重發與批次重發",
+          "desc": "啟用訊息重發選單及批次重發能力（8.0.80+）。"
+        }
+      }
+    },
+    {
+      "id": "delete_contact_keep_history",
+      "title": "删联系人保留聊天记录",
+      "desc": "删除联系人时可选保留聊天记录，删除时保留对应会话。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_delete_contact_keep_chat_history_open_switch",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_reserve_session_at_delete",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Keep Chat History When Deleting Contact",
+          "desc": "Adds an option to keep chat history and session when deleting a contact."
+        },
+        "zh-Hant": {
+          "title": "刪聯絡人保留聊天紀錄",
+          "desc": "刪除聯絡人時可選保留聊天紀錄，刪除時保留對應會話。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_image_edit_add_to_emoticon",
+      "title": "图片编辑后加为表情",
+      "desc": "图片编辑完成后可直接一键添加到自定义表情（8.0.81+）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_image_edit_add_to_emoticon",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Add Edited Image to Stickers",
+          "desc": "Adds an option to save an edited image directly as a sticker (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "圖片編輯後加為表情",
+          "desc": "圖片編輯完成後可直接一鍵加入自訂表情（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "image_and_emoticon_remove_bg",
+      "title": "图片与表情编辑抠图去背景",
+      "desc": "在图片编辑器与表情编辑器中启用一键移除背景（抠图）功能（8.0.81+）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_image_edit_remove_background",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_emoticon_edit_remove_background",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Remove Background in Image & Sticker Editor",
+          "desc": "Enables background removal in both the image editor and sticker editor (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "圖片與表情編輯摳圖去背景",
+          "desc": "在圖片編輯器與表情編輯器中啟用一鍵移除背景（摳圖）功能（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "emoticon_multi_edit_and_resort",
+      "title": "自定义表情批量编辑与重排",
+      "desc": "支持在自定义表情管理页批量编辑并自由拖动重新排序。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_multi_edit",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_new_emoticon_custom_manage_resort",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Batch Edit & Reorder Custom Stickers",
+          "desc": "Enables batch editing and reordering on the custom stickers management page."
+        },
+        "zh-Hant": {
+          "title": "自訂表情批次編輯與重排",
+          "desc": "支援在自訂表情管理頁批次編輯並自由拖動重新排序。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_enable_local_ocr_for_longpress_image_ios",
+      "title": "长按图片本地 OCR 识字",
+      "desc": "长按聊天图片时优先使用端侧本地 OCR 识别文字，响应更快（需重启生效）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_enable_local_ocr_for_longpress_image_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "On-Device OCR on Long-Press Image",
+          "desc": "Uses on-device OCR when long-pressing images in chat (restart required)."
+        },
+        "zh-Hant": {
+          "title": "長按圖片本機 OCR 識字",
+          "desc": "長按聊天圖片時優先使用端側本機 OCR 識別文字，回應更快（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "video_livephoto_normalize_mirror",
+      "title": "视频与实况图校正镜像方向",
+      "desc": "发送前置拍摄的视频或实况照片时自动校正镜像变换方向（8.0.81+）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_video_normalize_mirror_transform",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_livephoto_normalize_mirror_transform",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Fix Mirrored Video & Live Photo Orientation",
+          "desc": "Normalizes mirrored transform orientation when sending videos and Live Photos (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "影片與實況圖校正鏡像方向",
+          "desc": "傳送前置拍攝的影片或實況照片時自動校正鏡像變換方向（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_chat_video_enable_new_editor",
+      "title": "聊天视频新版编辑器",
+      "desc": "预览或发送聊天视频时使用新版视频编辑器，并支持编辑时输入关键词搜索配乐。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_chat_video_enable_new_editor",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_video_edit_search_music_after_input",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Chat Video Editor",
+          "desc": "Uses the new chat video editor with keyword music search."
+        },
+        "zh-Hant": {
+          "title": "聊天影片新版編輯器",
+          "desc": "預覽或傳送聊天影片時使用新版影片編輯器，並支援編輯時輸入關鍵字搜尋配樂。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_batch_pic_save_enable",
+      "title": "批量保存聊天图片",
+      "desc": "支持一次批量保存聊天或合并记录中的多张图片。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_batch_pic_save_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Batch Save Photos",
+          "desc": "Enables saving multiple chat photos at once."
+        },
+        "zh-Hant": {
+          "title": "批次儲存聊天圖片",
+          "desc": "支援一次批次儲存聊天或合併紀錄中的多張圖片。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_extra_large_file_supported",
+      "title": "支持超大文件传输",
+      "desc": "启用客户端超大文件支持开关（实际单文件上限仍受微信服务端策略约束）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_extra_large_file_supported",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Extra-Large File Support",
+          "desc": "Enables client-side extra-large file support (still subject to server limits)."
+        },
+        "zh-Hant": {
+          "title": "支援超大檔案傳輸",
+          "desc": "啟用用戶端超大檔案支援開關（實際單檔上限仍受微信伺服器策略約束）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voice_msg_session_auto_translate",
+      "title": "语音转文字自动续转",
+      "desc": "在当前聊天手动转写一条语音后，自动转写本会话后续收到的语音消息（8.0.81+）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_voice_msg_session_auto_translate",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Auto-Transcribe Following Voice Messages",
+          "desc": "After manually transcribing one voice message, automatically transcribes subsequent ones in the chat (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "語音轉文字自動續轉",
+          "desc": "在目前聊天手動轉寫一則語音後，自動轉寫本會話後續收到的語音訊息（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voice_trans_at_user",
+      "title": "语音转文字支持 @人",
+      "desc": "语音转文字输入时支持直接语音 @ 群成员（8.0.81+，需重启生效）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_at_user",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Mentions in Voice-to-Text",
+          "desc": "Supports @mentioning group members while using voice-to-text input (8.0.81+, restart required)."
+        },
+        "zh-Hant": {
+          "title": "語音轉文字支援 @人",
+          "desc": "語音轉文字輸入時支援直接語音 @ 群組成員（8.0.81+，需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voice_trans_emoji_recommend",
+      "title": "语音转文字联动推荐表情",
+      "desc": "语音转文字输入时联动推荐相关表情（需重启生效）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_emoji_recommend",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Sticker Suggestions in Voice-to-Text",
+          "desc": "Suggests stickers while using voice-to-text input (restart required)."
+        },
+        "zh-Hant": {
+          "title": "語音轉文字連動推薦表情",
+          "desc": "語音轉文字輸入時連動推薦相關表情（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "chat_dictation_full",
+      "title": "聊天语音听写与离线回退",
+      "desc": "开启聊天输入区语音听写、语音指令、粘贴后与输入面板保留听写图标，以及在线不可用时切换离线识别（8.0.81+，需重启生效）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_attachment_enabled",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_chat_dictation_command",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_chat_dictation_offline_fallback",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_dictation_icon_keep_on_input_panel_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_chat_dictation_keep_icon_after_paste",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Chat Dictation & Offline Fallback",
+          "desc": "Enables chat dictation, voice commands, persistent dictation icon, and offline fallback (8.0.81+, restart required)."
+        },
+        "zh-Hant": {
+          "title": "聊天語音聽寫與離線回退",
+          "desc": "開啟聊天輸入區語音聽寫、語音指令、貼上後與輸入面板保留聽寫圖示，以及線上不可用時切換離線識別（8.0.81+，需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "dialect_voice_recognize",
+      "title": "聊天语音方言识别",
+      "desc": "在按住说话、上滑转文字和聊天听写时启用方言识别能力（8.0.81+，需重启生效）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_expt_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_dialect_chat_dictation_recognize",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_dialect_chat_press_recognize",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_dialect_chat_swipe_up_recognize",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Dialect Speech Recognition",
+          "desc": "Enables Chinese dialect recognition for hold-to-talk, swipe-up transcription, and chat dictation (8.0.81+, restart required)."
+        },
+        "zh-Hant": {
+          "title": "聊天語音方言識別",
+          "desc": "在按住說話、上滑轉文字和聊天聽寫時啟用方言識別能力（8.0.81+，需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_input_translating_open",
+      "title": "聊天边写边译",
+      "desc": "启用聊天输入框实时边写边译功能，输入中文自动翻译为外语发送。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_input_translating_open",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Translate While Typing",
+          "desc": "Translates your text in real time as you type in chat."
+        },
+        "zh-Hant": {
+          "title": "聊天邊寫邊譯",
+          "desc": "啟用聊天輸入框即時邊寫邊譯功能，輸入中文自動翻譯為外語傳送。"
+        }
+      }
+    },
+    {
+      "id": "chat_translate_and_speak",
+      "title": "聊天消息与语音转写翻译",
+      "desc": "聊天消息始终显示翻译入口，语音消息转文字后支持翻译，并支持朗读翻译结果。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_chat_show_translate_entry",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_voicetrans_translate_entry",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_text_translate_speak",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Always Show Translate & Read Aloud",
+          "desc": "Always shows Translate on chat messages and voice transcripts, with read-aloud support."
+        },
+        "zh-Hant": {
+          "title": "聊天訊息與語音轉寫翻譯",
+          "desc": "聊天訊息始終顯示翻譯入口，語音訊息轉文字後支援翻譯，並支援朗讀翻譯結果。"
+        }
+      }
+    },
+    {
+      "id": "chat_speak_text_open",
+      "title": "聊天消息朗读与设置开关",
+      "desc": "开启聊天消息朗读入口，并在微信设置页显示「文字朗读」选项（8.0.81+）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_chat_speak_msg_open",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_speak_text_setting_open",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Message Read Aloud & Settings",
+          "desc": "Enables Read Aloud for chat messages and shows its toggle in Settings (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "聊天訊息朗讀與設定開關",
+          "desc": "開啟聊天訊息朗讀入口，並在微信設定頁顯示「文字朗讀」選項（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "schedule_v3_full",
+      "title": "新版提醒面板与重复提醒",
+      "desc": "启用 8.0.81 新版「设置提醒」面板，支持管理页新建提醒、编辑已有提醒、重复提醒及日期推荐（需重启生效）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_v3",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_schedule_new",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_schedule_edit",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_schedule_repeat",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_schedule_biz_recommend_date",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Reminders Panel & Repeat",
+          "desc": "Enables WeChat 8.0.81's redesigned Reminders panel with create, edit, repeat, and suggested dates (restart required)."
+        },
+        "zh-Hant": {
+          "title": "新版提醒面板與重複提醒",
+          "desc": "啟用 8.0.81 新版「設定提醒」面板，支援管理頁新建提醒、編輯已有提醒、重複提醒及日期推薦（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "schedule_system_alarm",
+      "title": "提醒调用系统闹钟（iOS 26+）",
+      "desc": "单次与重复微信提醒支持通过 iOS 26 系统闹钟强提醒，首次使用需授权系统闹钟；需同时开启「新版提醒面板与重复提醒」（8.0.81+）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_alarm",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_schedule_repeat_alarm",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "System Alarm Reminders (iOS 26+)",
+          "desc": "Uses iOS 26 system alarms for one-time and repeating WeChat reminders. Requires New Reminders Panel (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "提醒呼叫系統鬧鐘（iOS 26+）",
+          "desc": "單次與重複微信提醒支援透過 iOS 26 系統鬧鐘強提醒，首次使用需授權系統鬧鐘；需同時開啟「新版提醒面板與重複提醒」（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "schedule_wa_and_webview",
+      "title": "小程序与网页添加到提醒",
+      "desc": "在小程序菜单与内置网页菜单中显示「添加到提醒」入口（8.0.81+）。",
+      "category": "voice",
+      "keys": [
+        {
+          "key": "clicfg_schedule_wa",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_schedule_webview",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Add Mini-Programs & Webpages to Reminders",
+          "desc": "Adds 'Add to Reminders' to Mini-Program and in-app browser menus (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "小程式與網頁加入提醒",
+          "desc": "在小程式選單與內建網頁選單中顯示「加入提醒」入口（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "camera_auto_macro",
+      "title": "聊天拍摄自动微距",
+      "desc": "微信聊天拍摄支持自动切换微距镜头并在普通拍摄会话中启用（需支持微距的后置镜头机型，8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_auto_macro_switch_function_enabled",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Auto Macro in Chat Camera",
+          "desc": "Enables automatic macro switching in WeChat's chat camera on supported iPhones (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "聊天拍攝自動微距",
+          "desc": "微信聊天拍攝支援自動切換微距鏡頭並在普通拍攝會話中啟用（需支援微距的後置鏡頭機型，8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_c2c_sight_zoom_factor_control_function_enabled",
+      "title": "聊天拍摄变焦倍率控件（iOS 18+）",
+      "desc": "聊天拍摄界面显示多倍率快捷变焦按钮（需 iOS 18+）。注意：还需把当前机型代号、焦段和最大变焦写入白名单，请直接使用首页「拍摄变焦与机型白名单」一键自动识别并配置。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_zoom_factor_control_function_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Zoom Factor Controls (iOS 18+)",
+          "desc": "Shows quick zoom buttons in chat camera (iOS 18+). Also requires device whitelist & zoom stops—use Camera Zoom & Whitelist on Home."
+        },
+        "zh-Hant": {
+          "title": "聊天拍攝變焦倍率控制項（iOS 18+）",
+          "desc": "聊天拍攝介面顯示多倍率快捷變焦按鈕（需 iOS 18+）。注意：還需將目前機型代號、焦段和最大變焦寫入白名單，請直接使用首頁「拍攝變焦與機型白名單」一鍵自動識別並設定。"
+        }
+      }
+    },
+    {
+      "id": "camera_multi_lens_switch",
+      "title": "拍摄多摄自动切镜头与过渡动画",
+      "desc": "聊天拍照自动切换双摄/三摄、对焦自动切镜头，并开启镜头切换平滑过渡动画（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_use_triple_camera",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_camera_enable_auto_switch_camera_when_focusing",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_c2c_sight_lens_switch_transition_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Multi-Lens Auto Switch & Transition",
+          "desc": "Enables automatic dual/triple-lens switching when focusing plus smooth transition animations (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "拍攝多攝自動切鏡頭與過渡動畫",
+          "desc": "聊天拍照自動切換雙攝/三攝、對焦自動切鏡頭，並開啟鏡頭切換平滑過渡動畫（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "camera_high_res_4k_lock3a",
+      "title": "高画质拍照（4K 采集与 3A 锁定）",
+      "desc": "聊天拍照启用 4K 采集预设、尝试相机最高照片分辨率，并支持拍照锁定对焦/曝光/白平衡（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_use_4k_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_c2c_sight_take_photo_use_highest_resolution_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "High-Res 4K Capture & 3A Lock",
+          "desc": "Uses 4K capture preset, highest photo resolution, and focus/exposure/WB lock in chat camera (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "高畫質拍照（4K 擷取與 3A 鎖定）",
+          "desc": "聊天拍照啟用 4K 擷取預設、嘗試相機最高照片解析度，並支援拍照鎖定對焦/曝光/白平衡（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_quality_prioritization",
+      "title": "拍照质量优先模式",
+      "desc": "设置聊天拍照优先策略，默认写入 3（画质优先）；可在「实验详情」自定义：1 快速 / 2 均衡 / 3 质量（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_quality_prioritization",
+          "value": "3"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Photo Quality Prioritization",
+          "desc": "Prioritizes photo quality in chat camera (default 3; customize in Details: 1 Speed / 2 Balanced / 3 Quality, 8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "拍照畫質優先模式",
+          "desc": "設定聊天拍照優先策略，預設寫入 3（畫質優先）；可在「實驗詳情」自訂：1 快速 / 2 均衡 / 3 畫質（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
+      "title": "拍照定格快速返回",
+      "desc": "聊天气泡内拍完照片后定格画面并快速返回预览，减少拍摄延迟感（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Freeze-Frame Quick Return",
+          "desc": "Freezes the captured photo and returns quickly after pressing the shutter (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "拍照定格快速返回",
+          "desc": "聊天氣泡內拍完照片後定格畫面並快速返回預覽，減少拍攝延遲感（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "camera_1080p_original_video",
+      "title": "聊天拍摄 1080p 与原画视频",
+      "desc": "聊天内拍摄视频启用 1080p 分辨率并使用原始录制视频，保留更好清晰度。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_video_opt_enable_1080p",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_c2c_sight_take_video_opt_use_original_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "1080p & Original Chat Video Recording",
+          "desc": "Records chat videos at 1080p and uses original footage for higher quality."
+        },
+        "zh-Hant": {
+          "title": "聊天拍攝 1080p 與原畫影片",
+          "desc": "聊天內拍攝影片啟用 1080p 解析度並使用原始錄製影片，保留更好清晰度。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_camera_enable_pro_mode",
+      "title": "微信相机专业模式",
+      "desc": "按场景启用微信内置相机专业模式。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_camera_enable_pro_mode",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Camera Pro Mode",
+          "desc": "Enables Pro Mode in WeChat's camera where supported."
+        },
+        "zh-Hant": {
+          "title": "微信相機專業模式",
+          "desc": "按場景啟用微信內建相機專業模式。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_magnify_and_camera_zoom_ios",
+      "title": "视频通话双指放大与变焦",
+      "desc": "视频通话中支持双指捏合放大画面与调节相机变焦倍率（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_magnify_and_camera_zoom_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Pinch-to-Zoom in Video Calls",
+          "desc": "Enables pinch-to-magnify and camera zoom during video calls (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "視訊通話雙指放大與變焦",
+          "desc": "視訊通話中支援雙指捏合放大畫面與調整相機變焦倍率（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_non_duo_layout_menu_ios",
+      "title": "视频通话我的画面调节",
+      "desc": "视频通话时可通过菜单调节自己小窗画面的位置与布局（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_non_duo_layout_menu_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Adjust Your Own Video Layout",
+          "desc": "Adds a layout menu to adjust your own picture position during video calls (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "視訊通話我的畫面調整",
+          "desc": "視訊通話時可透過選單調整自己小視窗畫面的位置與版面（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_open_contact_profile",
+      "title": "通话中进对方资料页",
+      "desc": "音视频通话过程中点击对方头像可直接进入其资料页。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_open_contact_profile",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Open Profile During a Call",
+          "desc": "Tap the caller's avatar during a call to view their profile."
+        },
+        "zh-Hant": {
+          "title": "通話中進對方資料頁",
+          "desc": "音視訊通話過程中點擊對方頭像可直接進入其資料頁。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_mp_horizontal_split_ios",
+      "title": "多人视频通话水平分屏",
+      "desc": "多人视频通话时画面以水平分屏方式排列（8.0.80+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_mp_horizontal_split_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Horizontal Split in Group Video Calls",
+          "desc": "Arranges group video call participants in a horizontal split layout (8.0.80+)."
+        },
+        "zh-Hant": {
+          "title": "多人視訊通話水平分割",
+          "desc": "多人視訊通話時畫面以水平分割方式排列（8.0.80+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_float_card_layout_wrap_ios",
+      "title": "来电悬浮卡长昵称换行",
+      "desc": "来电顶部悬浮卡片在对方昵称过长时自动换行显示（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_float_card_layout_wrap_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Wrap Long Names on Call Banner",
+          "desc": "Wraps long caller nicknames onto multiple lines on the incoming call banner (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "來電懸浮卡長暱稱換行",
+          "desc": "來電頂部懸浮卡片在對方暱稱過長時自動換行顯示（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_ignore_ability_enhancement",
+      "title": "全屏来电支持忽略（1小时隐藏）",
+      "desc": "全屏来电界面新增「忽略」与 1 小时内隐藏来电选项。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_ignore_ability_enhancement",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Ignore / Hide Calls for 1 Hour",
+          "desc": "Adds Ignore and 'Hide calls for 1 hour' to the full-screen incoming call UI."
+        },
+        "zh-Hant": {
+          "title": "全螢幕來電支援忽略（1小時隱藏）",
+          "desc": "全螢幕來電介面新增「忽略」與 1 小時內隱藏來電選項。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_default_ringtone_fadein",
+      "title": "来电铃声音量渐强",
+      "desc": "默认来电铃声支持渐强播放，默认写入 1（2 秒渐强）；可在「实验详情」改为 2（4 秒渐强）（8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_default_ringtone_fadein",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Incoming Ringtone Fade-In",
+          "desc": "Gradually fades in the default ringtone (1 = 2s fade-in; change to 2 in Details for 4s, 8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "來電鈴聲音量漸強",
+          "desc": "預設來電鈴聲支援漸強播放，預設寫入 1（2 秒漸強）；可在「實驗詳情」改為 2（4 秒漸強）（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_video_record_generate_live",
+      "title": "保存通话画面为实况照片",
+      "desc": "视频通话中保存最近通话画面时可生成实况照片（Live Photo）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_video_record_generate_live",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Save Call Snapshot as Live Photo",
+          "desc": "Saves recent video call frames as Live Photos."
+        },
+        "zh-Hant": {
+          "title": "儲存通話畫面為實況照片",
+          "desc": "視訊通話中儲存最近通話畫面時可生成實況照片（Live Photo）。"
+        }
+      }
+    },
+    {
+      "id": "voip_ipad_callkit_and_recovery",
+      "title": "iPad 系统通话界面与中断恢复",
+      "desc": "在 iPad 上启用系统通话界面（CallKit）以及多人通话中断后的自动恢复（仅 iPad，8.0.81+）。",
+      "category": "camera",
+      "keys": [
+        {
+          "key": "clicfg_voip_ipad_system_call_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_voip_mp_interruption_recovery_ipad",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "iPad CallKit & Group Call Recovery",
+          "desc": "Enables system CallKit UI and group call interruption recovery on iPad (iPad only, 8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "iPad 系統通話介面與中斷恢復",
+          "desc": "在 iPad 上啟用系統通話介面（CallKit）以及多人通話中斷後的自動恢復（僅 iPad，8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "moments_hdr_videos",
+      "title": "朋友圈 HDR 视频",
+      "desc": "朋友圈支持播放与导出 HDR 视频（需设备和原始素材支持 HDR）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_can_play_hdr_videos",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_can_export_hdr_videos",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "HDR Videos in Moments",
+          "desc": "Plays and exports HDR videos in Moments on supported hardware."
+        },
+        "zh-Hant": {
+          "title": "朋友圈 HDR 影片",
+          "desc": "朋友圈支援播放與匯出 HDR 影片（需裝置和原始素材支援 HDR）。"
+        }
+      }
+    },
+    {
+      "id": "moments_live_photo_full",
+      "title": "朋友圈实况照片全功能",
+      "desc": "开启朋友圈发布、播放、自动播放、保存实况照片及静音菜单。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_live_photo_can_post_live_photos",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_live_photo_can_play_live_photos",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_live_photo_can_auto_play_live_photos",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_live_photo_can_save_live_photos",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_live_photo_shows_muted_menu",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Moments Live Photos Full Support",
+          "desc": "Enables posting, playing, auto-playing, saving, and muting Live Photos in Moments."
+        },
+        "zh-Hant": {
+          "title": "朋友圈實況照片全功能",
+          "desc": "開啟朋友圈發佈、播放、自動播放、儲存實況照片及靜音選單。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_moments_publish_progress_enable",
+      "title": "朋友圈发布进度条",
+      "desc": "发布朋友圈图文或视频时顶部显示实时上传进度条（8.0.81+）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_publish_progress_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Moments Upload Progress Bar",
+          "desc": "Shows an upload progress bar while posting to Moments (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "朋友圈發佈進度條",
+          "desc": "發佈朋友圈圖文或影片時頂部顯示即時上傳進度條（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "moments_flutter_user_page",
+      "title": "朋友圈个人页改版",
+      "desc": "新版 Flutter 个人页：支持年/月/日分栏与相册入口，「我 → 朋友圈」走新版页面。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_flutter_user_page",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_jump_to_self_page",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Moments Profile",
+          "desc": "Enables the new Flutter Moments profile with year/month/day sections."
+        },
+        "zh-Hant": {
+          "title": "朋友圈個人頁改版",
+          "desc": "新版 Flutter 個人頁：支援年/月/日分欄與相簿入口，「我 → 朋友圈」走新版頁面。"
+        }
+      }
+    },
+    {
+      "id": "moments_post_without_action_sheet",
+      "title": "发朋友圈直接进相册",
+      "desc": "点朋友圈右上角相机不再弹出「拍摄 / 从相册选择」，直接进入带拍摄按钮的相册选择器。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_post_without_action_sheet",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Direct Photo Picker in Moments",
+          "desc": "Tapping the Moments camera button opens the photo picker directly."
+        },
+        "zh-Hant": {
+          "title": "發朋友圈直接進相簿",
+          "desc": "點朋友圈右上角相機不再彈出「拍攝 / 從照片圖庫選擇」，直接進入帶拍攝按鈕的相簿選擇器。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_moments_player_zoom_enabled",
+      "title": "朋友圈视频播放缩放",
+      "desc": "观看朋友圈视频时支持双指捏合放大画面细节。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_player_zoom_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Pinch-to-Zoom Moments Videos",
+          "desc": "Supports pinch-to-zoom while playing videos in Moments."
+        },
+        "zh-Hant": {
+          "title": "朋友圈影片播放縮放",
+          "desc": "觀看朋友圈影片時支援雙指捏合放大畫面細節。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_ios_sns_dark_long_press_menu",
+      "title": "朋友圈深色长按菜单",
+      "desc": "长按朋友圈内容或图片时使用新版深色菜单样式（8.0.81+）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_dark_long_press_menu",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Dark Long-Press Menu in Moments",
+          "desc": "Uses the new dark long-press menu style in Moments (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "朋友圈深色長按選單",
+          "desc": "長按朋友圈內容或圖片時使用新版深色選單樣式（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "moments_comment_media",
+      "title": "朋友圈图片与表情评论",
+      "desc": "开启朋友圈评论发送与浏览图片、自定义表情及输入法表情。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_timeline_support_comment_image_post",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_timeline_support_comment_image_browse",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_timeline_support_comment_emoticon_post",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_timeline_support_comment_emoticon_browse",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_timeline_comment_support_ime_emoji",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Photo & Sticker Comments in Moments",
+          "desc": "Enables posting and viewing photos, stickers, and keyboard emojis in Moments comments."
+        },
+        "zh-Hant": {
+          "title": "朋友圈圖片與表情評論",
+          "desc": "開啟朋友圈評論傳送與瀏覽圖片、自訂表情及輸入法表情。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_timeline_delete_other_comment_enable",
+      "title": "朋友圈删除他人评论",
+      "desc": "允许在自己发布的朋友圈动态下删除他人的评论。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_timeline_delete_other_comment_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Delete Others' Comments on Your Posts",
+          "desc": "Allows deleting other people's comments under your Moments posts."
+        },
+        "zh-Hant": {
+          "title": "朋友圈刪除他人評論",
+          "desc": "允許在自己發佈的朋友圈動態下刪除他人的評論。"
+        }
+      }
+    },
+    {
+      "id": "moments_private_and_text_post",
+      "title": "朋友圈私密发布与长按纯文字",
+      "desc": "支持朋友圈私密发布，以及长按右上角相机发表纯文字动态（8.0.80+）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_private_publish",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_long_press_text_post",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Private Post & Long-Press Text Post",
+          "desc": "Enables private Moments posting and long-pressing the camera icon for text-only posts (8.0.80+)."
+        },
+        "zh-Hant": {
+          "title": "朋友圈私密發佈與長按純文字",
+          "desc": "支援朋友圈私密發佈，以及長按右上角相機發表純文字動態（8.0.80+）。"
+        }
+      }
+    },
+    {
+      "id": "moments_native_search",
+      "title": "朋友圈原生搜索入口",
+      "desc": "在朋友圈与个人主页显示原生搜索入口，快速检索动态内容。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_native_search_entrance",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ios_sns_user_page_search_entrance",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Native Search in Moments",
+          "desc": "Adds native search entries in Moments and profile pages."
+        },
+        "zh-Hant": {
+          "title": "朋友圈原生搜尋入口",
+          "desc": "在朋友圈與個人主頁顯示原生搜尋入口，快速檢索動態內容。"
+        }
+      }
+    },
+    {
+      "id": "moments_double_tap_select",
+      "title": "朋友圈双击按语义/整段选字",
+      "desc": "双击朋友圈正文支持按自然语言语义或整段快速选中文字复制。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_timeline_enable_double_tap_natural_language_selection",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_timeline_enable_double_tap_paragraph_selection",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Smart Double-Tap Text Selection",
+          "desc": "Double-tapping Moments text selects by natural phrase or whole paragraph."
+        },
+        "zh-Hant": {
+          "title": "朋友圈雙擊按語意/整段選字",
+          "desc": "雙擊朋友圈正文支援按自然語言語意或整段快速選中文字複製。"
+        }
+      }
+    },
+    {
+      "id": "moments_like_easter_egg",
+      "title": "朋友圈点赞彩蛋",
+      "desc": "浏览朋友圈、自己动态被点赞及个人相册页显示 2026 点赞彩蛋（受活动条件影响）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_like_easter_egg_browse_enabled_2026",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_like_easter_egg_post_enabled_2026",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_like_easter_egg_album_enabled_2026",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Moments Like Easter Eggs",
+          "desc": "Shows 2026 like Easter eggs while browsing Moments and in your album."
+        },
+        "zh-Hant": {
+          "title": "朋友圈按讚彩蛋",
+          "desc": "瀏覽朋友圈、自己動態被按讚及個人相簿頁顯示 2026 按讚彩蛋（受活動條件影響）。"
+        }
+      }
+    },
+    {
+      "id": "moments_like_easter_egg_confetti",
+      "title": "点赞彩蛋撒花",
+      "desc": "点赞彩蛋附带撒花特效并忽略活动时间限制；需同时开启「朋友圈点赞彩蛋」（8.0.81+）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_like_easter_egg_confetti_enabled_2026",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_like_easter_egg_confetti_ignore_active_time_2026",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Like Easter Egg Confetti",
+          "desc": "Adds confetti to like Easter eggs regardless of event dates (requires Moments Like Easter Eggs, 8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "按讚彩蛋撒花",
+          "desc": "按讚彩蛋附帶撒花特效並忽略活動時間限制；需同時開啟「朋友圈按讚彩蛋」（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_moments_ai_cover_enabled",
+      "title": "朋友圈 AI 封面",
+      "desc": "开启朋友圈 AI 生成/智能封面功能（8.0.81+）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_ai_cover_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Moments AI Cover",
+          "desc": "Enables AI cover support for Moments (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "朋友圈 AI 封面",
+          "desc": "開啟朋友圈 AI 生成/智慧封面功能（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "textstate_enhanced",
+      "title": "微信状态增强（修改/多发/提醒好友）",
+      "desc": "支持修改已发布状态、发布与连续浏览多条状态、发纯文字状态，以及发布或「我也设个状态」时提醒指定好友（8.0.81+）。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_status_enable_modify",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_textstate_multiple_publish_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_textstate_multiple_browse_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_textstate_ios_enable_text_only_status_publish",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_textstate_ios_enable_notified_users",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_status_metoo_notify_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Enhanced WeChat Status",
+          "desc": "Edit posted status, post/browse multiple statuses, text-only status, and notify selected friends (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "微信狀態增強（修改/多發/提醒好友）",
+          "desc": "支援修改已發佈狀態、發佈與連續瀏覽多則狀態、發純文字狀態，以及發佈或「我也設個狀態」時提醒指定好友（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "fav_multi_select_send",
+      "title": "收藏多选发送",
+      "desc": "进入收藏后可多选条目并批量转发发送给好友或群聊（需重启生效）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_new_multselect",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fav_chat_multi_select_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Multi-Select Favorites to Send",
+          "desc": "Select multiple items in Favorites and forward them together (restart required)."
+        },
+        "zh-Hant": {
+          "title": "收藏多選傳送",
+          "desc": "進入收藏後可多選項目並批次轉發傳送給好友或群組（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_fav_turn_to_note_in_longclick_ios_enable",
+      "title": "收藏长按转笔记",
+      "desc": "长按收藏条目可直接一键转换为微信笔记（8.0.80+）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_turn_to_note_in_longclick_ios_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Long-Press Favorite to Note",
+          "desc": "Long-press a favorite item to convert it directly into a note (8.0.80+)."
+        },
+        "zh-Hant": {
+          "title": "收藏長按轉筆記",
+          "desc": "長按收藏項目可直接一鍵轉換為微信筆記（8.0.80+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_fav_live_photo_ios",
+      "title": "收藏支持实况图",
+      "desc": "收藏导入、消息转收藏与笔记选图均支持实况照片（8.0.81+）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_live_photo_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Live Photos in Favorites",
+          "desc": "Supports saving, viewing, and inserting Live Photos in Favorites and Notes (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "收藏支援實況圖",
+          "desc": "收藏匯入、訊息轉收藏與筆記選圖均支援實況照片（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "fav_origin_and_streaming",
+      "title": "收藏原图原视频与流式播放",
+      "desc": "收藏支持保存查看原图与原视频，收藏视频支持边下边播流式播放。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_origin_img_video_ios_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fav_video_streaming_enable_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Original Media & Video Streaming in Favorites",
+          "desc": "Supports original photos/videos and streaming video playback in Favorites."
+        },
+        "zh-Hant": {
+          "title": "收藏原圖原影片與串流播放",
+          "desc": "收藏支援儲存檢視原圖與原影片，收藏影片支援邊下邊播串流播放。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_fav_note_ios_separate_tab",
+      "title": "收藏与笔记独立标签页",
+      "desc": "将「收藏」与「笔记」拆分为独立标签页便于管理（需重启生效）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_ios_separate_tab",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Separate Favorites & Notes Tabs",
+          "desc": "Separates Favorites and Notes into dedicated tabs (restart required)."
+        },
+        "zh-Hant": {
+          "title": "收藏與筆記獨立標籤頁",
+          "desc": "將「收藏」與「筆記」拆分為獨立標籤頁便於管理（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "fav_pin_recent_capacity",
+      "title": "收藏置顶、最近使用与容量管理",
+      "desc": "支持收藏置顶、显示最近使用内容，并显示收藏容量管理入口（8.0.81+）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_pin_top_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fav_recent_used",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fav_capacity_entry",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Pin, Recent Items & Storage Manager",
+          "desc": "Enables pinning favorites, recently used list, and storage capacity management (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "收藏置頂、最近使用與容量管理",
+          "desc": "支援收藏置頂、顯示最近使用內容，並顯示收藏容量管理入口（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_fav_fast_mp_page_enable",
+      "title": "收藏公众号文章离线缓存加速",
+      "desc": "为已收藏的公众号文章启用离线缓存加速打开。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_fav_fast_mp_page_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Offline Cache for Saved Articles",
+          "desc": "Caches favorited Official Account articles for faster offline opening."
+        },
+        "zh-Hant": {
+          "title": "收藏公眾號文章離線快取加速",
+          "desc": "為已收藏的公眾號文章啟用離線快取加速開啟。"
+        }
+      }
+    },
+    {
+      "id": "wenote_paste_and_speaker",
+      "title": "笔记粘贴文件与听写区分说话人",
+      "desc": "笔记编辑器支持直接粘贴文件与剪贴板解析，语音听写时自动区分不同说话人。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_wenote_paste_file_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_wenote_native_paste_file_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_wenote_enable_pasteboard_parse",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_wenote_editor_distinguish_speaker_on_dictation_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Paste Files & Speaker Diarization in Notes",
+          "desc": "Allows pasting files in Notes and distinguishes speakers during note dictation."
+        },
+        "zh-Hant": {
+          "title": "筆記貼上檔案與聽寫區分說話人",
+          "desc": "筆記編輯器支援直接貼上檔案與剪貼簿解析，語音聽寫時自動區分不同說話人。"
+        }
+      }
+    },
+    {
+      "id": "wenote_quick_convert_halfscreen",
+      "title": "朋友圈/聊天直转笔记与半屏记笔记",
+      "desc": "支持将朋友圈或聊天分享直接转为笔记，并可在公众号文章页半屏快速添加笔记（8.0.81+）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fav_note_add_from_mp_half_screen",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Direct Note Convert & Half-Screen Note",
+          "desc": "Convert shared Moments/chat items into notes and take half-screen notes while reading articles (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "朋友圈/聊天直轉筆記與半螢幕記筆記",
+          "desc": "支援將朋友圈或聊天分享直接轉為筆記，並可在公眾號文章頁半螢幕快速新增筆記（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "webview_reader_toolkit",
+      "title": "内置浏览器翻译、长截图与音频浮窗",
+      "desc": "内置网页支持划词翻译、长按图片翻译、菜单「保存为图片」长截图及网页音频浮窗。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_ios_webview_select_text_translate",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_webview_show_image_translate_entry",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_webview_menu_save_as_image",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_webview_audio_float_window",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "In-App Browser Translate, Full-Page Capture & Audio Float",
+          "desc": "Adds text/image translation, Save as Image long screenshot, and floating web audio window."
+        },
+        "zh-Hant": {
+          "title": "內建瀏覽器翻譯、長截圖與音訊浮窗",
+          "desc": "內建網頁支援劃詞翻譯、長按圖片翻譯、選單「儲存為圖片」長截圖及網頁音訊浮窗。"
+        }
+      }
+    },
+    {
+      "id": "biz_article_enhancements",
+      "title": "公众号文章摘录图、搜索与语音评论",
+      "desc": "公众号文章支持摘录生成分享长图、右上角快速搜索以及文章评论语音输入。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_biz_ios_excerpt_share_image",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_webview_rightbaritem_search_mp",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_biz_mp_page_comment_voice_input_enable_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Article Excerpt Card, Search & Voice Comment",
+          "desc": "Enables sharing article excerpts as images, top-right article search, and voice input in comments."
+        },
+        "zh-Hant": {
+          "title": "公眾號文章摘錄圖、搜尋與語音評論",
+          "desc": "公眾號文章支援摘錄生成分享長圖、右上角快速搜尋以及文章評論語音輸入。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_ting_single_audio_auto_play",
+      "title": "连续朗读",
+      "desc": "启用「从当前听」连续朗读能力（原版 WCLab 保留项）。",
+      "category": "favorites",
+      "keys": [
+        {
+          "key": "clicfg_ting_single_audio_auto_play",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Continuous Read Aloud",
+          "desc": "Enables continuous audio/article playback."
+        },
+        "zh-Hant": {
+          "title": "連續朗讀",
+          "desc": "啟用「從目前聽」連續朗讀能力（原版 WCLab 保留項）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_inviter_user_all_member_can_see",
+      "title": "群成员进群方式与邀请人可见",
+      "desc": "非群主与管理员也可在群成员资料中查看邀请人、进群时间和进群方式。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_inviter_user_all_member_can_see",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_chatroom_join_info_display_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "See Group Inviter & Join Info",
+          "desc": "Shows inviter, join time, and join method on group member profiles for all members."
+        },
+        "zh-Hant": {
+          "title": "群組成員入群方式與邀請人可見",
+          "desc": "非群主與管理員也可在群組成員資料中檢視邀請人、入群時間和入群方式。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_chatroom_at_info_copy_enable",
+      "title": "复制群消息保留 @ 成员",
+      "desc": "复制包含 @ 人的群聊消息并粘贴发送时，自动保留真实的 @ 提醒信息。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_at_info_copy_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Preserve @Mentions When Copying",
+          "desc": "Preserves real @mention metadata when copying and pasting group messages."
+        },
+        "zh-Hant": {
+          "title": "複製群訊息保留 @ 成員",
+          "desc": "複製包含 @ 人的群聊訊息並貼上傳送時，自動保留真實的 @ 提醒資訊。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_chatroom_new_at_enable",
+      "title": "群聊新版 @ 成员选择页",
+      "desc": "群聊输入 @ 时使用重构后的新版成员选择页。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_new_at_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Group @Mention Picker",
+          "desc": "Uses the redesigned member picker when typing @ in groups."
+        },
+        "zh-Hant": {
+          "title": "群聊新版 @ 成員選擇頁",
+          "desc": "群聊輸入 @ 時使用重構後的新版成員選擇頁。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_quick_edit_contact_remark_switch",
+      "title": "个人主页快速备注",
+      "desc": "联系人个人主页右上角新增快速编辑备注入口。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_quick_edit_contact_remark_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Quick Remarks on Profiles",
+          "desc": "Adds a quick remark edit button at the top right of contact profiles."
+        },
+        "zh-Hant": {
+          "title": "個人主頁快速備註",
+          "desc": "聯絡人個人主頁右上角新增快速編輯備註入口。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_contact_remark_voice_input_open_switch",
+      "title": "备注页语音输入",
+      "desc": "联系人备注页支持语音输入快速录入备注。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_contact_remark_voice_input_open_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Voice Input on Remark Page",
+          "desc": "Enables voice input on the contact remark editor."
+        },
+        "zh-Hant": {
+          "title": "備註頁語音輸入",
+          "desc": "聯絡人備註頁支援語音輸入快速錄入備註。"
+        }
+      }
+    },
+    {
+      "id": "contact_perm_and_greeting",
+      "title": "加好友预设权限与常用招呼语",
+      "desc": "添加好友时可直接配置朋友权限与常用招呼语，并在好友资料页显示权限入口。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_add_friend_perm_and_cmn_greeting_mng_switch",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_profile_show_permissio_in_friend_info_open_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Friend Permissions & Quick Greetings",
+          "desc": "Set friend permissions and saved greetings when adding friends, and view permissions on profiles."
+        },
+        "zh-Hant": {
+          "title": "加好友預設權限與常用招呼語",
+          "desc": "新增好友時可直接設定朋友權限與常用招呼語，並在好友資料頁顯示權限入口。"
+        }
+      }
+    },
+    {
+      "id": "fts_image_and_voice_search",
+      "title": "搜索聊天图片与语音转写文字",
+      "desc": "支持在首页搜索聊天中的图片消息以及语音消息的转写文字（8.0.81+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_home_image_msg_search_enabled",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fts_voice_trans_msg_search_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Search Chat Photos & Voice Transcripts",
+          "desc": "Search image messages and transcribed voice messages directly from Chats search (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "搜尋聊天圖片與語音轉寫文字",
+          "desc": "支援在首頁搜尋聊天中的圖片訊息以及語音訊息的轉寫文字（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_ios_local_search_setting_enabled",
+      "title": "本地搜索微信设置项",
+      "desc": "在微信本地搜索框输入关键词即可直接搜到对应的微信设置页面（需重启生效）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_ios_local_search_setting_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Search WeChat Settings Locally",
+          "desc": "Find WeChat settings directly from the main search bar (restart required)."
+        },
+        "zh-Hant": {
+          "title": "本機搜尋微信設定項",
+          "desc": "在微信本機搜尋框輸入關鍵字即可直接搜到對應的微信設定頁面（需重啟生效）。"
+        }
+      }
+    },
+    {
+      "id": "global_search_image_and_ai",
+      "title": "全局搜索以图搜图与 AI 搜索",
+      "desc": "在全局搜索中开启以图搜图和 AI 搜索能力。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_use_img_search",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ios_global_search_show_ai_search",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Visual Search & AI Search",
+          "desc": "Enables image search and AI search inside global search."
+        },
+        "zh-Hant": {
+          "title": "全域搜尋以圖搜圖與 AI 搜尋",
+          "desc": "在全域搜尋中開啟以圖搜圖和 AI 搜尋能力。"
+        }
+      }
+    },
+    {
+      "id": "search_box_voice_entry",
+      "title": "首页搜索框长按语音找人发消息",
+      "desc": "启用首页搜索框长按语音入口并显示「可按住 找人发消息」样式（8.0.80+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_fts_search_box_long_press_ask_xiaowei_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_global_search_voice_entry_style",
+          "value": "3"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Hold Search Bar for Voice Messaging",
+          "desc": "Enables long-pressing the home search bar for quick voice-to-find-contact messaging (8.0.80+)."
+        },
+        "zh-Hant": {
+          "title": "首頁搜尋框長按語音找人發訊息",
+          "desc": "啟用首頁搜尋框長按語音入口並顯示「可按住 找人發訊息」樣式（8.0.80+）。"
+        }
+      }
+    },
+    {
+      "id": "shareext_livephoto_and_origin_video",
+      "title": "系统分享支持实况图与原视频",
+      "desc": "从 iOS 相册或第三方 App 通过系统分享发送到微信时，支持实况照片并保留原视频（8.0.80+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_shareext_enable_live_photo_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_shareext_origin_video_enable_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Live Photos & Original Videos in Share Sheet",
+          "desc": "Preserves Live Photos and original videos when sharing to WeChat via the iOS Share Sheet (8.0.80+)."
+        },
+        "zh-Hant": {
+          "title": "系統分享支援實況圖與原影片",
+          "desc": "從 iOS 相簿或第三方 App 透過系統分享傳送到微信時，支援實況照片並保留原影片（8.0.80+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_wedrop_enable_livephotos",
+      "title": "碰一碰传输实况照片",
+      "desc": "面对面碰一碰传图时支持直接传输实况照片。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_wedrop_enable_livephotos",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "WeDrop Live Photos",
+          "desc": "Supports transferring Live Photos via tap-to-share."
+        },
+        "zh-Hant": {
+          "title": "碰一碰傳輸實況照片",
+          "desc": "面對面碰一碰傳圖時支援直接傳輸實況照片。"
+        }
+      }
+    },
+    {
+      "id": "roam_backup_bg_and_icloud",
+      "title": "漫游备份后台任务与云端/iCloud",
+      "desc": "聊天记录漫游备份支持后台运行，并开启 iCloud 与云端备份相关开关（实际可用性受账号灰度制约，8.0.81+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_roam_backup_enable_background_task",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_roam_enable_icloud",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_cloud_backup",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Background Roaming & iCloud Backup",
+          "desc": "Enables background task support for roaming backup along with iCloud/cloud backup switches (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "漫遊備份背景任務與雲端/iCloud",
+          "desc": "聊天紀錄漫遊備份支援背景執行，並開啟 iCloud 與雲端備份相關開關（實際可用性受帳號灰度制約，8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_weapp_menu_add_to_desktop",
+      "title": "小程序菜单「添加到桌面」",
+      "desc": "在小程序右上角「…」菜单中显示「添加到桌面」快捷方式入口。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_weapp_menu_add_to_desktop",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Add Mini-Program to Home Screen",
+          "desc": "Shows 'Add to Home Screen' in the Mini-Program menu."
+        },
+        "zh-Hant": {
+          "title": "小程式選單「加入桌面」",
+          "desc": "在小程式右上角「…」選單中顯示「加入桌面」捷徑入口。"
+        }
+      }
+    },
+    {
+      "id": "hearing_aid_ios",
+      "title": "iOS 助听模式与设置入口",
+      "desc": "启用微信 iOS 助听音频增强及设置页入口（适合配合 AirPods 助听/辅助听力场景）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_hearing_aid_enable_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_settings_hearing_aid_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "iOS Hearing Aid Support",
+          "desc": "Enables WeChat's iOS Hearing Aid mode and settings entry."
+        },
+        "zh-Hant": {
+          "title": "iOS 助聽模式與設定入口",
+          "desc": "啟用微信 iOS 助聽音訊增強及設定頁入口（適合配合 AirPods 助聽/輔助聽力場景）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_finder_profile_liquid_glass_enabled",
+      "title": "视频号主页液态玻璃样式",
+      "desc": "视频号主页启用 8.0.81 液态玻璃视觉样式（需 iOS 26 及界面支持）。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_finder_profile_liquid_glass_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Channels Profile Liquid Glass",
+          "desc": "Enables Liquid Glass styling on Channels profile pages (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "影片號主頁液態玻璃樣式",
+          "desc": "影片號主頁啟用 8.0.81 液態玻璃視覺樣式（需 iOS 26 及介面支援）。"
+        }
+      }
+    },
+    {
+      "id": "finder_copy_link_and_origin_media",
+      "title": "视频号复制链接与原图/原视频",
+      "desc": "支持复制视频号作品链接、查看原图及上传原始视频（8.0.81+）。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_finder_copy_link",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_image_original_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_upload_origin_video",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Copy Link, Original Photos & Video Upload",
+          "desc": "Enables copying Channels links, original photos, and uploading original videos (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "影片號複製連結與原圖/原影片",
+          "desc": "支援複製影片號作品連結、檢視原圖及上傳原始影片（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "long_video_pip_and_bg",
+      "title": "长视频画中画与后台播放",
+      "desc": "长视频支持画中画小窗悬浮播放及切出后台继续播放音频。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_longvideo_inpicture",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_long_video_background_play_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Long Video PiP & Background Playback",
+          "desc": "Enables Picture-in-Picture and background playback for long videos."
+        },
+        "zh-Hant": {
+          "title": "長影片畫中畫與背景播放",
+          "desc": "長影片支援畫中畫小視窗懸浮播放及切出背景繼續播放音訊。"
+        }
+      }
+    },
+    {
+      "id": "finder_live_pip_and_lockscreen",
+      "title": "视频号直播画中画与锁屏播放",
+      "desc": "观看视频号直播与信息流直播时支持画中画悬浮和锁屏继续听声音。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_feed_pip",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_live_lock_screen_play",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_live_feed_lock_screen_play",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Live Stream PiP & Lock-Screen Audio",
+          "desc": "Enables Picture-in-Picture and lock-screen audio playback for Channels live streams."
+        },
+        "zh-Hant": {
+          "title": "影片號直播畫中畫與鎖定畫面播放",
+          "desc": "觀看影片號直播與資訊流直播時支援畫中畫懸浮和鎖定畫面繼續聽聲音。"
+        }
+      }
+    },
+    {
+      "id": "finder_progress_and_fastforward",
+      "title": "视频号精细拖进度与快进按钮",
+      "desc": "开启播放进度条精细微调以及快进/长按快进按钮。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_finder_progress_bar_fine_tune_enable",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_skip_forward_btn_switch",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_skip_forward_button_long_press",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Fine Scrubber & Fast-Forward Button",
+          "desc": "Enables fine-grained progress scrubbing and tap/hold fast-forward controls in Channels."
+        },
+        "zh-Hant": {
+          "title": "影片號精細拖進度與快轉按鈕",
+          "desc": "開啟播放進度條精細微調以及快轉/長按快轉按鈕。"
+        }
+      }
+    },
+    {
+      "id": "finder_comment_history_and_translate",
+      "title": "视频号个人评论历史与自动翻译",
+      "desc": "支持查看自己在视频号发过的个人评论历史，并开启评论自动翻译（8.0.81+）。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_finder_enable_personal_comment_history",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_finder_comment_auto_translate",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Personal Comment History & Auto-Translate",
+          "desc": "View your Channels comment history and auto-translate foreign comments (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "影片號個人評論歷史與自動翻譯",
+          "desc": "支援檢視自己在影片號發過的個人評論歷史，並開啟評論自動翻譯（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_finder_dislike_selection_without_confirm",
+      "title": "视频号「不感兴趣」免二次确认",
+      "desc": "点选视频号「不感兴趣」直接生效，不再弹出二次确认框。",
+      "category": "finder",
+      "keys": [
+        {
+          "key": "clicfg_finder_dislike_selection_without_confirm",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "One-Tap Not Interested",
+          "desc": "Skips the extra confirmation prompt when marking Channels videos Not Interested."
+        },
+        "zh-Hant": {
+          "title": "影片號「不感興趣」免二次確認",
+          "desc": "點選影片號「不感興趣」直接生效，不再彈出二次確認框。"
+        }
+      }
+    },
+    {
+      "id": "ad_reduce_moments_dynamic",
+      "title": "减少朋友圈动态广告与互动干扰",
+      "desc": "关闭广告预加载、下拉动态更新广告、动态广告内容、常规互动振动及广告主评论强制置顶（8.0.81+）。",
+      "category": "privacy",
+      "keys": [
+        {
+          "key": "clicfg_ad_forbid_dynamic_update_on_pull",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ad_preload_config_disabled",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ad_timeline_dynamic_feed_disabled",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ad_forbid_boss_comment_force_first",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ad_timeline_common_interaction_shake_disabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Reduce Moments Ad Preload & Dynamic Effects",
+          "desc": "Disables ad preloading, pull-to-refresh ad updates, dynamic ad feeds, ad vibration, and pinned advertiser comments (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "減少朋友圈動態廣告與互動干擾",
+          "desc": "關閉廣告預載、下拉動態更新廣告、動態廣告內容、常規互動震動及廣告主評論強制置頂（8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "ad_disable_tracking_reports",
+      "title": "停止广告标识符与设备信息上报",
+      "desc": "网页预加载禁止读取 IDFA，并关闭广告 IDFA/IDFV、设备信息、运营商与 UA 上报。",
+      "category": "privacy",
+      "keys": [
+        {
+          "key": "clicfg_ad_forbidden_fetch_idfa_in_preloadwebview",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_close_ad_idfa_report",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_close_ad_idfv_report",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_close_ad_device_info_report",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_close_ad_carrier_report",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_close_ad_user_agent_report",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Block Ad IDFA/IDFV & Device Telemetry",
+          "desc": "Blocks IDFA fetch in preloaded webviews and stops reporting IDFA, IDFV, device info, carrier, and UA for ads."
+        },
+        "zh-Hant": {
+          "title": "停止廣告識別碼與裝置資訊上報",
+          "desc": "網頁預載禁止讀取 IDFA，並關閉廣告 IDFA/IDFV、裝置資訊、電信業者與 UA 上報。"
+        }
+      }
+    },
+    {
+      "id": "fold_micro_merchant_and_service_notice",
+      "title": "折叠微商朋友圈与服务通知",
+      "desc": "自动折叠刷屏微商朋友圈内容，并在服务通知中折叠模板消息。",
+      "category": "privacy",
+      "keys": [
+        {
+          "key": "clicfg_timeline_micro_merchant_fold_switch",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_service_notice_template_message_fold_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Fold Spam Moments & Service Notices",
+          "desc": "Folds repetitive commercial Moments posts and template messages in Service Notifications."
+        },
+        "zh-Hant": {
+          "title": "摺疊微商朋友圈與服務通知",
+          "desc": "自動摺疊洗版微商朋友圈內容，並在服務通知中摺疊範本訊息。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_block_user_ring_recommend",
+      "title": "屏蔽用户来电铃声推荐",
+      "desc": "隐藏并屏蔽来电铃声推荐提示。",
+      "category": "privacy",
+      "keys": [
+        {
+          "key": "clicfg_block_user_ring_recommend",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Hide Ringtone Recommendations",
+          "desc": "Blocks user ringtone recommendation prompts."
+        },
+        "zh-Hant": {
+          "title": "屏蔽使用者來電鈴聲推薦",
+          "desc": "隱藏並屏蔽來電鈴聲推薦提示。"
+        }
+      }
+    },
+    {
+      "id": "image_remove_exif_on_save",
+      "title": "保存图片时移除 EXIF 元数据",
+      "desc": "保存图片到本地时移除照片 EXIF 拍摄参数与位置等元数据，保护隐私。",
+      "category": "privacy",
+      "keys": [
+        {
+          "key": "clicfg_image_exif_remove_while_saving",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_image_exif_remove_using_multimedia",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Strip EXIF Metadata When Saving Photos",
+          "desc": "Removes EXIF metadata (camera/location info) when saving images."
+        },
+        "zh-Hant": {
+          "title": "儲存圖片時移除 EXIF 中繼資料",
+          "desc": "儲存圖片到本機時移除照片 EXIF 拍攝參數與位置等中繼資料，保護隱私。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_login_passkey_entry_ios",
+      "title": "通行密钥（Passkey）",
+      "desc": "允许国区账号在「账号与安全」中创建通行密钥（原版 WCLab 保留项）。",
+      "category": "experimental",
+      "keys": [
+        {
+          "key": "clicfg_login_passkey_entry_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Passkey",
+          "desc": "Allows mainland China accounts to create Passkeys in Account Security."
+        },
+        "zh-Hant": {
+          "title": "通行金鑰（Passkey）",
+          "desc": "允許國區帳號在「帳號與安全」中建立通行金鑰（原版 WCLab 保留項）。"
+        }
+      }
+    },
+    {
+      "id": "yuanbao_file_and_article_summary",
+      "title": "元宝 AI 总结文件与公众号文章",
+      "desc": "在聊天文件与公众号文章中显示元宝 AI 总结入口（还需账号与元宝服务支持）。",
+      "category": "experimental",
+      "keys": [
+        {
+          "key": "clicfg_yuanbao_message_file_summary_entry",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_yuanbao_message_biz_article_summary_entry",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Yuanbao AI Summary for Files & Articles",
+          "desc": "Shows Yuanbao AI summary entries for chat files and Official Account articles (server support required)."
+        },
+        "zh-Hant": {
+          "title": "元寶 AI 總結檔案與公眾號文章",
+          "desc": "在聊天檔案與公眾號文章中顯示元寶 AI 總結入口（還需帳號與元寶服務支援）。"
+        }
+      }
+    },
+    {
+      "id": "ask_xiaowei_entries",
+      "title": "聊天与图片「问小微」入口",
+      "desc": "在聊天输入框、加号面板、聊天图片长按菜单及朋友圈看图页显示「问小微」入口（需小微服务可用，8.0.81+）。",
+      "category": "experimental",
+      "keys": [
+        {
+          "key": "clicfg_ask_xiaowei_chat_input_box_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_ask_xiaowei_chat_add_panel_ios",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_enable_ask_xiaowei_image",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_sns_ask_xiaowei_image_viewer_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Ask Xiaowei Entries",
+          "desc": "Shows Ask Xiaowei entries in chat input, + panel, chat images, and Moments viewer (requires Xiaowei service, 8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "聊天與圖片「問小微」入口",
+          "desc": "在聊天輸入框、加號面板、聊天圖片長按選單及朋友圈看圖頁顯示「問小微」入口（需小微服務可用，8.0.81+）。"
+        }
+      }
+    },
+    {
+      "id": "clicfg_enable_setting_device_version_preview",
+      "title": "设置页预览设备版本",
+      "desc": "在微信设置页中开启设备版本预览展示（8.0.81+）。",
+      "category": "experimental",
+      "keys": [
+        {
+          "key": "clicfg_enable_setting_device_version_preview",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Device Version Preview in Settings",
+          "desc": "Enables device version preview inside Settings (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "設定頁預覽裝置版本",
+          "desc": "在微信設定頁中開啟裝置版本預覽顯示（8.0.81+）。"
+        }
+      }
+    }
+  ]
+}
