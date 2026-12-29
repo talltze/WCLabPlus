@@ -50,7 +50,7 @@
 
 ## 鸣谢
 
-- **[huami1314 — WCLab](https://github.com/huami1314/WCLab)**：本项目二改所基于的原版开源项目（GNU GPL v3）
+- **[huami1314 — WCLab](https://github.com/huami1314/WCLab)**：本项目修改所基于的原版开源项目（GNU GPL v3）
 - [huami1314 — WCABTestConfig](https://github.com/huami1314/WCABTestConfig)：远程实验清单规范与上游清单
 - [lostfnm — hotd0g](https://github.com/lostfnm/hotd0g)：默认沙盒逃逸通道的原始研究（GPL-3.0）
 - [rooootdev — blobswap](https://github.com/rooootdev/blobswap)：File Provider 书签引导方案（GPL-3.0）
