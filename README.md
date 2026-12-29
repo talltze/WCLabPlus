@@ -17,7 +17,7 @@
 
 | 模块 | 新增/增强内容 |
 | --- | --- |
-| 拍摄变焦与机型白名单 | 自动识别当前设备硬件代号（如 iPhone 16 Pro Max → `iPhone17,2`）并自动匹配光学焦段与最大变焦倍数（覆盖 iPhone 11–18 全系，未知机型支持硬件探测或手动填写/套用预设）；**无损合并**写入 `clicfg_c2c_sight_zoom_factor_control_function_is_support_switch`、`zoom_factors`、`max_zoom_factor` 三个 JSON 键（保留微信原有其他机型配置），同时一键联动开启变焦控件、自动微距、多摄切换过渡、3A 锁定与拍照画质优先级 |
+| 拍摄变焦与机型白名单 | 自动识别当前设备硬件代号并自动匹配光学焦段与最大变焦倍数（覆盖 iPhone 11–18 全系，未知机型支持硬件探测或手动填写/套用预设）；**无损合并**写入 `clicfg_c2c_sight_zoom_factor_control_function_is_support_switch`、`zoom_factors`、`max_zoom_factor` 三个 JSON 键（保留微信原有其他机型配置），同时一键联动开启变焦控件、自动微距、多摄切换过渡、3A 锁定与拍照画质优先级 |
 | 动态配置功能开关 | 在原有「首页加号菜单」之外新增 `dynacfg.xml` / `DynaCfg_split.archive` 实用开关页，支持直接开关 `ShowSendOK`（发送成功标记）、`MMEnableChatRoomRemark`（群备注）、`EnableC2CFileAISummary`（聊天文件元宝总结）、`VoiceVOIPSwitch=2`（语音/视频通话并列）、`VOIPCallType=1`、`VoipUseCallKitSwitch=0`、`EnableStereoAudio`（立体声）、`VoiceInputTransInRealTime` / `VoiceNoiseSuppression`、`StatusAllowComment` 等 13 项，支持原始快照精准还原 |
 | 微信 8.0.81 扩展清单 | 完整保留原版全部 33 项开关，结合微信 iOS 8.0.81 实测对照表扩充至 **10 大分类、120 项精选开关（221 个独立 `ExptService` 键）**，涵盖新版提醒与 iOS 26 系统闹钟、语音续转/听写/方言、消息批量撤回/原画视频/删好友保留记录、抠图去背景、朋友圈实况图/图片评论/搜索、收藏原图/笔记增强、网页长截图翻译、视频号画中画/后台播放、广告与隐私净化等 |
 | 无损合并远程同步 | 点击「同步远程配置」时改为**增量合并**，完整保留所有 WCLab+ 内置二改分类与功能，仅追加远程新增项，不再覆盖回上游精简列表；并新增「恢复内置功能清单」按钮 |
