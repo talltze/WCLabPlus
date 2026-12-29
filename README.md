@@ -57,6 +57,11 @@
 - [forcequitOS / Taj C — worse_query](https://github.com/forcequitOS/worse_query)
 - [PIE-xu — WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass)
 
+## Contributors
+
+- **[talltze](https://github.com/talltze)** — 项目维护与需求设计
+- **[Gemini](https://github.com/apps/gemini-code-assist)**（`gemini-code-assist[bot]`）— AI 协同开发与测试
+
 ## 免责声明
 
 本项目仅供学习与技术交流。修改前请做好备份，修改微信实验缓存与动态配置可能导致微信功能异常，使用者须自行承担风险。
